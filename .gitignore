@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+
+# web build output
+web/dist/
+
+# electron-builder packaged app output
+dist/
+
+# vendored Terraform binary (fetched per-OS via scripts/fetch-terraform.js)
+vendor/
+
+# per-run workspaces (hold uploaded PEM/license/tokens + terraform state) — NEVER commit
+runs/
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# secrets / uploads
+*.pem
+*.lic
+*.license
+terraform.tfvars
+
+# OS / editor
+.DS_Store
+*.log
+
+# GCP OAuth client (desktop app) — written by CI from repo secrets; never committed.
+server/lib/gcp-oauth.json
+client_secret_*.json
